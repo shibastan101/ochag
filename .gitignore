@@ -1,0 +1,13 @@
+node_modules/
+dist/
+server/data.json
+server/data.json.tmp
+server/.cache/
+.npm-cache/
+.pnpm-store/
+.screenshots/
+.tmp/
+*.log
+.env
+.env.local
+.DS_Store
