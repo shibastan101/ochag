@@ -1,0 +1,556 @@
+{
+  "version": 2,
+  "users": [
+    {
+      "id": "usr_anna",
+      "name": "Аня",
+      "email": "anna@ochag.app",
+      "passwordHash": "bb6ec4479701d6bc4202ae09acf8b3a5:b7211b2a75d9bb2fd26ff5340c3d9e58632e2d86010140b5b495972792a7925a9e1f6076cbea1c636c1073b5b3a3fcea5765913f69a7abf4e1de4102598fa869",
+      "color": "#C75B4A",
+      "createdAt": "2026-07-27T22:23:18.046Z"
+    },
+    {
+      "id": "usr_max",
+      "name": "Максим",
+      "email": "max@ochag.app",
+      "passwordHash": "4287b933ff47e515e76c23ac565e86f9:33cad87af4c7da1e5160329969a9f0756fd510fab290cea1547c0c9e175861e8c7330c11ae517ecde39cebb6b635d685e5871afc84de6a3b43724a37abfd3af8",
+      "color": "#2F6350",
+      "createdAt": "2026-07-29T22:23:18.080Z"
+    },
+    {
+      "id": "usr_fe360a7713d8bca3",
+      "name": "Катя",
+      "email": "shiba.inuken@yandex.ru",
+      "passwordHash": "f51bdc9ae6a8d3e4f86936856eaa9b15:f247eaa84eff0df0936cc18c8592ab44ab80b3af1c14844467ce30f81933ce69d8a98a172664f111710619668d67e5d7a7632aa1b22767be670a7484e974828f",
+      "color": "#B07A2E",
+      "createdAt": "2026-11-25T00:17:00.439Z"
+    },
+    {
+      "id": "usr_2e112eaa535b3293",
+      "name": "Дмитрий",
+      "email": "dmsh0001@yandex.ru",
+      "passwordHash": "a5769ebee049f74855c0936052b3645f:535af8b7360d50e0614b266c8e9940c05f6ebb8ee2737b88075813ff3c66b23b54ae9622a3f241f24e0090f34d265a4543eabcaac6a65956cecb7786789328a3",
+      "color": "#5C5E8E",
+      "createdAt": "2026-11-25T10:49:49.412Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "paRVuwh1SziGoxvkIYaBDKL8O-Xztyz18-xh1nUo8Hk",
+      "userId": "usr_anna",
+      "createdAt": "2026-11-24T22:23:23.251Z",
+      "expiresAt": "2026-12-24T22:23:23.251Z"
+    },
+    {
+      "token": "HkoDBmULulJIf9--BouG4ju90lyVMKOPKzMep2eSmyI",
+      "userId": "usr_anna",
+      "createdAt": "2026-11-24T22:23:31.181Z",
+      "expiresAt": "2026-12-24T22:23:31.181Z"
+    },
+    {
+      "token": "lDnAvWPAIRG7sLv54vETZy2UF0Tcnog5XCYsCrBCIk4",
+      "userId": "usr_anna",
+      "createdAt": "2026-11-24T22:24:53.762Z",
+      "expiresAt": "2026-12-24T22:24:53.762Z"
+    },
+    {
+      "token": "5p9wJ_VKlI8A8a0VHREGQMXGKorxzDUOnLhd6JlQq9E",
+      "userId": "usr_anna",
+      "createdAt": "2026-11-24T22:25:02.095Z",
+      "expiresAt": "2026-12-24T22:25:02.095Z"
+    },
+    {
+      "token": "vkqNmSl6rDYSdLCrIq-Iug0M9NhqEjL0dBQndxWd6fw",
+      "userId": "usr_anna",
+      "createdAt": "2026-11-24T22:27:11.177Z",
+      "expiresAt": "2026-12-24T22:27:11.177Z"
+    },
+    {
+      "token": "A1kCWd-fbfHteY7r0peC6dLJ9c9w9YL8RXEQVFBFOaM",
+      "userId": "usr_anna",
+      "createdAt": "2026-11-24T22:27:22.113Z",
+      "expiresAt": "2026-12-24T22:27:22.113Z"
+    },
+    {
+      "token": "jzZAj2wB67CkNje8vfzP-AS7mSLBFtkmZWag5zHUOek",
+      "userId": "usr_anna",
+      "createdAt": "2026-11-24T22:27:23.288Z",
+      "expiresAt": "2026-12-24T22:27:23.288Z"
+    },
+    {
+      "token": "DnPwk70o6s1XQhWCNzo2cCFtfgmcPKaspeLfHeVIeUY",
+      "userId": "usr_anna",
+      "createdAt": "2026-11-24T22:28:21.797Z",
+      "expiresAt": "2026-12-24T22:28:21.797Z"
+    },
+    {
+      "token": "VSEpU2bckkppZhj9-c2pDJPYdG40btvTxb3Apt6zpK0",
+      "userId": "usr_anna",
+      "createdAt": "2026-11-24T22:29:59.633Z",
+      "expiresAt": "2026-12-24T22:29:59.633Z"
+    },
+    {
+      "token": "529MnA2LHx9ZSRieEaNgD96WWWOFUZodSqiis91xuzA",
+      "userId": "usr_anna",
+      "createdAt": "2026-11-25T00:08:56.139Z",
+      "expiresAt": "2026-12-25T00:08:56.139Z"
+    },
+    {
+      "token": "NGi-nhH_i1LEPJ-JX_CYpJjPxRYBK_QocAK1Zz84wt8",
+      "userId": "usr_anna",
+      "createdAt": "2026-11-25T00:12:23.576Z",
+      "expiresAt": "2026-12-25T00:12:23.576Z"
+    },
+    {
+      "token": "OQrvWwpVY-S3KSkdJwOR1w_8Kj_IfGNE0BgJIyPNNM8",
+      "userId": "usr_fe360a7713d8bca3",
+      "createdAt": "2026-11-25T00:17:00.441Z",
+      "expiresAt": "2026-12-25T00:17:00.441Z"
+    },
+    {
+      "token": "J_5qC3O8GewbUCDFFSRo9OLjlFO7vI4PU8PGZUML9UU",
+      "userId": "usr_fe360a7713d8bca3",
+      "createdAt": "2026-11-25T10:38:47.370Z",
+      "expiresAt": "2026-12-25T10:38:47.370Z"
+    },
+    {
+      "token": "NHy2V58_8xvoCnWwCAnyNfBRhb36cakJDzkcFSkhlN0",
+      "userId": "usr_2e112eaa535b3293",
+      "createdAt": "2026-11-25T10:49:49.414Z",
+      "expiresAt": "2026-12-25T10:49:49.414Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "prj_demo",
+      "name": "На ремонт",
+      "targetAmount": 300000,
+      "ownerId": "usr_anna",
+      "inviteCode": "ochag-demo1",
+      "createdAt": "2026-07-27T22:23:18.080Z"
+    },
+    {
+      "id": "prj_86711f26663b33dd",
+      "name": "На путешествие",
+      "targetAmount": 30000,
+      "ownerId": "usr_anna",
+      "inviteCode": "3303eeabd",
+      "createdAt": "2026-11-24T23:50:25.872Z"
+    },
+    {
+      "id": "prj_6582881d07f71e51",
+      "name": "Ремонт дома",
+      "targetAmount": 100000,
+      "ownerId": "usr_fe360a7713d8bca3",
+      "inviteCode": "a000d97e6",
+      "createdAt": "2026-11-25T00:17:28.168Z"
+    },
+    {
+      "id": "prj_23783553edbd196c",
+      "name": "Интерьер",
+      "targetAmount": 200000,
+      "ownerId": "usr_fe360a7713d8bca3",
+      "inviteCode": "5c091bfdc",
+      "createdAt": "2026-11-25T15:11:33.434Z"
+    }
+  ],
+  "memberships": [
+    {
+      "projectId": "prj_demo",
+      "userId": "usr_anna",
+      "role": "owner",
+      "joinedAt": "2026-07-27T22:23:18.080Z"
+    },
+    {
+      "projectId": "prj_demo",
+      "userId": "usr_max",
+      "role": "member",
+      "joinedAt": "2026-07-30T22:23:18.081Z"
+    },
+    {
+      "projectId": "prj_86711f26663b33dd",
+      "userId": "usr_anna",
+      "role": "owner",
+      "joinedAt": "2026-11-24T23:50:25.872Z"
+    },
+    {
+      "projectId": "prj_6582881d07f71e51",
+      "userId": "usr_fe360a7713d8bca3",
+      "role": "owner",
+      "joinedAt": "2026-11-25T00:17:28.168Z"
+    },
+    {
+      "projectId": "prj_6582881d07f71e51",
+      "userId": "usr_2e112eaa535b3293",
+      "role": "member",
+      "joinedAt": "2026-11-25T10:50:19.868Z"
+    },
+    {
+      "projectId": "prj_23783553edbd196c",
+      "userId": "usr_fe360a7713d8bca3",
+      "role": "owner",
+      "joinedAt": "2026-11-25T15:11:33.434Z"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "cnt_8d46213f35f466a4",
+      "projectId": "prj_demo",
+      "userId": "usr_anna",
+      "amount": 5000,
+      "date": "2026-11-25",
+      "comment": "",
+      "createdAt": "2026-11-24T23:49:19.192Z"
+    }
+  ],
+  "products": [
+    {
+      "originalPrice": null,
+      "unitPrice": null,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "/products/chair.svg"
+      ],
+      "projectId": "prj_demo",
+      "addedBy": "usr_anna",
+      "updatedAt": "2026-10-20T22:23:18.081Z",
+      "purchasedAt": "2026-11-12T22:23:18.081Z",
+      "id": "prd_chair",
+      "title": "Кресло «Пелла»",
+      "url": "https://www.ozon.ru/search/?text=кресло+пелла",
+      "imageUrl": "/products/chair.svg",
+      "price": 34990,
+      "quantity": 1,
+      "priority": 2,
+      "pinned": false,
+      "purchased": true,
+      "createdAt": "2026-10-20T22:23:18.081Z"
+    },
+    {
+      "originalPrice": null,
+      "unitPrice": null,
+      "description": "",
+      "characteristics": [],
+      "gallery": [],
+      "id": "prd_37df6f20f4499d24",
+      "projectId": "prj_demo",
+      "addedBy": "usr_anna",
+      "title": "Полотенца",
+      "url": "https://ozon.ru/t/g5TvZf4",
+      "imageUrl": "",
+      "price": 0,
+      "quantity": 1,
+      "priority": 2,
+      "pinned": false,
+      "purchased": false,
+      "purchasedAt": null,
+      "createdAt": "2026-11-24T23:52:26.157Z",
+      "updatedAt": "2026-11-24T23:52:26.157Z"
+    },
+    {
+      "originalPrice": 7358,
+      "unitPrice": null,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "https://ir.ozone.ru/s3/multimedia-1-7/wc2500/8544043951.jpg",
+        "https://ir.ozone.ru/s3/multimedia-1-7/wc2500/8544043915.jpg",
+        "https://ir.ozone.ru/s3/multimedia-1-5/wc2500/8544043985.jpg",
+        "https://ir.ozone.ru/s3/multimedia-1-0/wc2500/8544043944.jpg"
+      ],
+      "id": "prd_45794a1b2ec2c13e",
+      "projectId": "prj_6582881d07f71e51",
+      "addedBy": "usr_fe360a7713d8bca3",
+      "title": "Мультиварка 5л, 20 автоматическими программами и 3D-нагревом Tuvio TMC04D5S, 930 Вт, двухслойное антипригарное покрытие, программы фритюр и су-вид, серая, Яндек",
+      "url": "https://ozon.ru/t/JHmIqrd",
+      "imageUrl": "https://ir.ozone.ru/s3/multimedia-1-c/wc2500/10001330904.jpg",
+      "price": 6622,
+      "quantity": 1,
+      "priority": 3,
+      "pinned": true,
+      "purchased": false,
+      "purchasedAt": null,
+      "createdAt": "2026-11-25T00:28:15.482Z",
+      "updatedAt": "2026-11-25T00:40:24.061Z"
+    },
+    {
+      "originalPrice": 7503,
+      "unitPrice": null,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "https://ir.ozone.ru/s3/multimedia-1-3/wc2500/15304544175.jpg",
+        "https://ir.ozone.ru/s3/multimedia-1-t/wc2500/15186327149.jpg",
+        "https://ir.ozone.ru/s3/multimedia-1-0/wc2500/13547090268.jpg",
+        "https://ir.ozone.ru/s3/multimedia-1-f/wc2500/8851736211.jpg"
+      ],
+      "id": "prd_da45f3f10d6628cf",
+      "projectId": "prj_6582881d07f71e51",
+      "addedBy": "usr_fe360a7713d8bca3",
+      "title": "Аэрогриль DEMIAND LEOCRISP Wi-Fi 6 л управление через приложение, окно в чаше, 8 программ, антипригарное покрытие, книга рецептов",
+      "url": "https://ozon.ru/t/7EWkNoW",
+      "imageUrl": "https://ir.ozone.ru/s3/multimedia-1-g/wc2500/21411809620.jpg",
+      "price": 6753,
+      "quantity": 1,
+      "priority": 3,
+      "pinned": true,
+      "purchased": false,
+      "purchasedAt": null,
+      "createdAt": "2026-11-25T00:40:05.522Z",
+      "updatedAt": "2026-11-25T00:40:05.522Z"
+    },
+    {
+      "originalPrice": 5989,
+      "unitPrice": null,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "https://ir.ozone.ru/s3/multimedia-1-f/wc2500/7488469851.jpg",
+        "https://ir.ozone.ru/s3/multimedia-1-2/wc2500/7472675810.jpg",
+        "https://ir.ozone.ru/s3/multimedia-1-u/wc2500/7472675802.jpg",
+        "https://ir.ozone.ru/s3/multimedia-1-8/wc2500/7472675816.jpg"
+      ],
+      "id": "prd_23655caf2aa3717c",
+      "projectId": "prj_6582881d07f71e51",
+      "addedBy": "usr_fe360a7713d8bca3",
+      "title": "Микроволновая Печь Hyundai HYM-M2096 черный, 20 л, мощность СВЧ 700 Вт",
+      "url": "https://ozon.ru/t/wfGKYib",
+      "imageUrl": "https://ir.ozone.ru/s3/multimedia-1-k/wc2500/21093066092.jpg",
+      "price": 5390,
+      "quantity": 1,
+      "priority": 2,
+      "pinned": false,
+      "purchased": false,
+      "purchasedAt": null,
+      "createdAt": "2026-11-25T00:42:55.277Z",
+      "updatedAt": "2026-11-25T10:31:01.154Z"
+    },
+    {
+      "originalPrice": null,
+      "unitPrice": null,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "https://c.dns-shop.ru/thumb/st1/fit/wm/0/0/0ec13427cb5eec7b02d2d8ed2c9aef01/42011c8e669284c967431ca27530f49234a4a0a46c6e83e2ddffc7fffe7cb290.png.webp"
+      ],
+      "id": "prd_741f0fd9f89b8012",
+      "projectId": "prj_6582881d07f71e51",
+      "addedBy": "usr_fe360a7713d8bca3",
+      "title": "Холодильник с морозильником Beko B1RCSK312W белый",
+      "url": "https://www.dns-shop.ru/product/730a9950ced2ed20/holodilnik-s-morozilnikom-beko-b1rcsk312w-belyj/",
+      "imageUrl": "https://c.dns-shop.ru/thumb/st1/fit/wm/0/0/3bdf93c9b45689b72725d0833f2a9d5a/b593e79819e6fc21f444d42c7639d2be43264c56b89a4de8aedb9d63b3abc9d6.jpg.webp",
+      "price": 27999,
+      "quantity": 1,
+      "priority": 3,
+      "pinned": true,
+      "purchased": false,
+      "purchasedAt": null,
+      "createdAt": "2026-11-25T00:46:08.406Z",
+      "updatedAt": "2026-11-25T00:46:08.406Z"
+    },
+    {
+      "originalPrice": null,
+      "unitPrice": null,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "https://c.dns-shop.ru/thumb/st1/fit/500/500/da33b81dd5124c3b95b4f9c15bfba756/af724a7df21aa5b370ff28e7a8f8357c68bc3e4aa5021206126a7c23b44a8509.jpg.webp"
+      ],
+      "id": "prd_8e145c454bb1efb6",
+      "projectId": "prj_6582881d07f71e51",
+      "addedBy": "usr_fe360a7713d8bca3",
+      "title": "Стиральная машина Beko WSPE7612W белый",
+      "url": "https://www.dns-shop.ru/product/4dba50eee3a22ff2/stiralnaa-masina-beko-wspe7612w-belyj/?utm_source=webmaster_msk&utm_medium=cpc&utm_campaign=webmaster_msk&ysclid=mwvema6u0253808566",
+      "imageUrl": "https://c.dns-shop.ru/thumb/st1/fit/500/500/da33b81dd5124c3b95b4f9c15bfba756/af724a7df21aa5b370ff28e7a8f8357c68bc3e4aa5021206126a7c23b44a8509.jpg.webp",
+      "price": 23999,
+      "quantity": 1,
+      "priority": 3,
+      "pinned": true,
+      "purchased": false,
+      "purchasedAt": null,
+      "createdAt": "2026-11-25T00:48:42.604Z",
+      "updatedAt": "2026-11-25T10:28:31.527Z"
+    },
+    {
+      "id": "prd_4e631f0b1e066ceb",
+      "projectId": "prj_23783553edbd196c",
+      "addedBy": "usr_fe360a7713d8bca3",
+      "title": "Набор столовой посуды APOLLO \"Marocco\" темно-зеленый 16 предметов",
+      "url": "https://ozon.ru/t/p8HWQXy",
+      "imageUrl": "https://ir.ozone.ru/s3/multimedia-1-a/wc2500/10704405646.jpg",
+      "price": 4020,
+      "originalPrice": 4466,
+      "unitPrice": null,
+      "quantity": 1,
+      "priority": 3,
+      "pinned": true,
+      "purchased": false,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "https://ir.ozone.ru/s3/multimedia-1-a/wc2500/10704405646.jpg"
+      ],
+      "purchasedAt": null,
+      "createdAt": "2026-11-25T15:16:37.054Z",
+      "updatedAt": "2026-11-25T15:16:37.054Z"
+    },
+    {
+      "id": "prd_da31279b71a7bc99",
+      "projectId": "prj_23783553edbd196c",
+      "addedBy": "usr_fe360a7713d8bca3",
+      "title": "Набор кухонной навески из дерева, деревянные лопатки для кухни, поварёшки, 4 шт",
+      "url": "https://ozon.ru/t/mDUvLT6",
+      "imageUrl": "https://ir.ozone.ru/s3/multimedia-1-9/wc2500/11789473617.jpg",
+      "price": 3019,
+      "originalPrice": 3355,
+      "unitPrice": null,
+      "quantity": 1,
+      "priority": 3,
+      "pinned": true,
+      "purchased": false,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "https://ir.ozone.ru/s3/multimedia-1-9/wc2500/11789473617.jpg"
+      ],
+      "purchasedAt": null,
+      "createdAt": "2026-11-25T15:35:28.795Z",
+      "updatedAt": "2026-11-25T15:35:28.795Z"
+    },
+    {
+      "id": "prd_1cec51c40da32ae2",
+      "projectId": "prj_23783553edbd196c",
+      "addedBy": "usr_fe360a7713d8bca3",
+      "title": "Салфетка для сервировки стола 45х30 см, прямоугольная, тканевая, подстилка под тарелку, 1 шт, Varman.pro",
+      "url": "https://market.yandex.ru/cc/Beq5eY",
+      "imageUrl": "https://avatars.mds.yandex.net/get-mpic/4912684/2a000001927c4b18645d3a5a169d29953ed1/optimize",
+      "price": 346,
+      "originalPrice": 1388,
+      "unitPrice": null,
+      "quantity": 1,
+      "priority": 1,
+      "pinned": false,
+      "purchased": false,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "https://avatars.mds.yandex.net/get-mpic/4912684/2a000001927c4b18645d3a5a169d29953ed1/optimize"
+      ],
+      "purchasedAt": null,
+      "createdAt": "2026-11-25T16:10:40.724Z",
+      "updatedAt": "2026-11-25T16:10:40.724Z"
+    },
+    {
+      "id": "prd_c0b19950cea1f236",
+      "projectId": "prj_23783553edbd196c",
+      "addedBy": "usr_fe360a7713d8bca3",
+      "title": "Держатель деревянный для бумажных полотенец Adelica, 30 см, берёза",
+      "url": "https://market.yandex.ru/cc/Beq8hm",
+      "imageUrl": "https://avatars.mds.yandex.net/get-mpic/16462969/2a000001995c55d4e1a1a539d91f469779e8/optimize",
+      "price": 505,
+      "originalPrice": 1046,
+      "unitPrice": null,
+      "quantity": 1,
+      "priority": 1,
+      "pinned": false,
+      "purchased": false,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "https://avatars.mds.yandex.net/get-mpic/16462969/2a000001995c55d4e1a1a539d91f469779e8/optimize"
+      ],
+      "purchasedAt": null,
+      "createdAt": "2026-11-25T16:11:49.661Z",
+      "updatedAt": "2026-11-25T16:11:49.661Z"
+    },
+    {
+      "id": "prd_216d3b2d1e6d0d00",
+      "projectId": "prj_23783553edbd196c",
+      "addedBy": "usr_fe360a7713d8bca3",
+      "title": "Сервировочная дорожка на стол Этель, размер 90×300 см, цвет зелёный",
+      "url": "https://market.yandex.ru/cc/BeqCrf",
+      "imageUrl": "https://avatars.mds.yandex.net/get-mpic/22475729/picdda7ae5a9f77f0cd680b1faa1a5ce171/optimize",
+      "price": 393,
+      "originalPrice": 717,
+      "unitPrice": null,
+      "quantity": 1,
+      "priority": 1,
+      "pinned": false,
+      "purchased": false,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "https://avatars.mds.yandex.net/get-mpic/22475729/picdda7ae5a9f77f0cd680b1faa1a5ce171/optimize"
+      ],
+      "purchasedAt": null,
+      "createdAt": "2026-11-25T16:14:02.768Z",
+      "updatedAt": "2026-11-25T16:14:02.768Z"
+    },
+    {
+      "id": "prd_a004fc30f11623b4",
+      "projectId": "prj_23783553edbd196c",
+      "addedBy": "usr_fe360a7713d8bca3",
+      "title": "Доска разделочная \"Классика\" с желобом, 30x20x0.8 см, массив березы",
+      "url": "https://market.yandex.ru/cc/BeqHg9",
+      "imageUrl": "https://avatars.mds.yandex.net/get-mpic/10637301/2a0000019aa00effc659572d3a4f7d9da066/optimize",
+      "price": 200,
+      "originalPrice": 365,
+      "unitPrice": null,
+      "quantity": 1,
+      "priority": 1,
+      "pinned": false,
+      "purchased": false,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "https://avatars.mds.yandex.net/get-mpic/10637301/2a0000019aa00effc659572d3a4f7d9da066/optimize"
+      ],
+      "purchasedAt": null,
+      "createdAt": "2026-11-25T16:17:04.542Z",
+      "updatedAt": "2026-11-25T16:17:04.542Z"
+    },
+    {
+      "id": "prd_e67000895034ac29",
+      "projectId": "prj_23783553edbd196c",
+      "addedBy": "usr_fe360a7713d8bca3",
+      "title": "Маслёнка Phibo \"Классика\", с крышкой, пластиковая, 18x9.5x6.5см, цвет микс",
+      "url": "https://market.yandex.ru/cc/BeqRFG",
+      "imageUrl": "https://avatars.mds.yandex.net/get-mpic/16479329/2a0000019dfc57f497091871e624f5cc206c/optimize",
+      "price": 262,
+      "originalPrice": 542,
+      "unitPrice": null,
+      "quantity": 1,
+      "priority": 1,
+      "pinned": false,
+      "purchased": false,
+      "description": "",
+      "characteristics": [],
+      "gallery": [
+        "https://avatars.mds.yandex.net/get-mpic/16479329/2a0000019dfc57f497091871e624f5cc206c/optimize"
+      ],
+      "purchasedAt": null,
+      "createdAt": "2026-11-25T16:21:44.201Z",
+      "updatedAt": "2026-11-25T16:21:44.201Z"
+    }
+  ],
+  "createdAt": "2026-11-24T22:23:18.008Z",
+  "trips": [
+    {
+      "destination": "",
+      "startDate": "",
+      "endDate": "2027-07-01",
+      "budget": 200000,
+      "notes": "",
+      "coverImage": "",
+      "pinned": true,
+      "id": "trp_3cd75081b8790d83",
+      "projectId": "prj_6582881d07f71e51",
+      "createdBy": "usr_fe360a7713d8bca3",
+      "title": "Приэльбрусье",
+      "createdAt": "2026-11-25T00:21:55.533Z",
+      "updatedAt": "2026-11-25T00:21:55.533Z"
+    }
+  ],
+  "tripItems": []
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Латунный арочный торшер">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eee5d5"/>
+      <stop offset="1" stop-color="#e1d3bf"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f6dcae" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#f6dcae" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9b372"/>
+      <stop offset="1" stop-color="#af8341"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d5ad6c"/>
+      <stop offset="1" stop-color="#b68a4c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="0" y="440" width="800" height="160" fill="#cdb18b"/>
+  <path d="M0 487h800M0 541h800M0 584h800" stroke="#b2966e" stroke-width="2" opacity=".35"/>
+  <circle cx="287" cy="266" r="182" fill="url(#glow)"/>
+  <path d="M112 0v365h168V0" fill="#e4d6c0" opacity=".6"/>
+  <path d="M112 365h168" stroke="#d0bfa6" stroke-width="2"/>
+  <ellipse cx="315" cy="514" rx="192" ry="26" fill="#987b58" opacity=".17"/>
+  <g>
+    <path d="M576 475V355c0-124-96-178-203-178" fill="none" stroke="url(#brass)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M576 354v121" stroke="#c29a5b" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="576" cy="489" rx="70" ry="17" fill="#b68d50"/>
+    <ellipse cx="576" cy="483" rx="70" ry="17" fill="#c8a160"/>
+    <path d="M373 177c-14-24-35-37-59-41l-48 65h123z" fill="url(#shade)"/>
+    <path d="M266 201h123" stroke="#9c753d" stroke-width="4" opacity=".55"/>
+    <path d="M302 201v14c0 18 12 31 29 31s29-13 29-31v-14" fill="#f2d9a7" opacity=".85"/>
+    <circle cx="373" cy="177" r="7" fill="#a87e40"/>
+  </g>
+  <g>
+    <rect x="608" y="393" width="116" height="12" rx="5" fill="#a77b4d"/>
+    <path d="M620 405h9v70h-9zM703 405h9v70h-9z" fill="#8f663d"/>
+    <rect x="628" y="366" width="52" height="8" rx="3" fill="#6f8265"/>
+    <rect x="632" y="374" width="52" height="8" rx="3" fill="#c18c62"/>
+    <rect x="626" y="382" width="58" height="8" rx="3" fill="#e0cba9"/>
+    <path d="M684 347c0-12 9-22 21-22s21 10 21 22v46h-42z" fill="#d9c8ae"/>
+  </g>
+  <g opacity=".65">
+    <path d="M167 270c0-39 30-70 68-70s68 31 68 70v193H167z" fill="#d7c7b1"/>
+    <path d="M167 270c0-39 30-70 68-70s68 31 68 70" fill="none" stroke="#c5b096" stroke-width="3"/>
+    <path d="M235 200v263" stroke="#c5b096" stroke-width="2"/>
+  </g>
+  <rect width="800" height="600" fill="none" stroke="#d8c8b2" stroke-width="2"/>
+</svg>

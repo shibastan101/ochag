@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Дубовый обеденный стол с вазой">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efe7d7"/>
+      <stop offset="1" stop-color="#e3d5bf"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c2915c"/>
+      <stop offset="1" stop-color="#aa7747"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d4bb98"/>
+      <stop offset="1" stop-color="#c9ad87"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <path d="M66 86c0-31 25-56 56-56h116c31 0 56 25 56 56v260H66z" fill="#f7f0e2"/>
+  <path d="M66 86c0-31 25-56 56-56h116c31 0 56 25 56 56" fill="none" stroke="#d7c6ab" stroke-width="3"/>
+  <rect x="92" y="52" width="176" height="274" fill="#dfe7da" opacity=".55"/>
+  <circle cx="205" cy="150" r="47" fill="#e6c483" opacity=".75"/>
+  <path d="M312 0v390M0 333h800" stroke="#c7b296" stroke-width="2" opacity=".45"/>
+  <rect y="438" width="800" height="162" fill="url(#floor)"/>
+  <path d="M0 486h800M0 540h800M0 584h800" stroke="#b1946d" stroke-width="2" opacity=".38"/>
+  <ellipse cx="400" cy="524" rx="288" ry="29" fill="#8f7252" opacity=".16"/>
+  <g>
+    <rect x="158" y="312" width="484" height="27" rx="13" fill="url(#top)"/>
+    <path d="M175 338h34v156h-34zM591 338h34v156h-34z" fill="#95663c"/>
+    <path d="M170 492h44M586 492h44" stroke="#80552f" stroke-width="4" opacity=".55"/>
+    <path d="M193 327c68-10 156-14 264-14 73 0 133 4 180 14" fill="none" stroke="#d5aa74" stroke-width="2" opacity=".6"/>
+  </g>
+  <g>
+    <path d="M320 246c0-46 14-80 32-105 21 36 31 72 26 105Z" fill="#5e7c63"/>
+    <path d="M347 246c-25-31-34-61-21-84 27 22 37 53 21 84Z" fill="#49684f"/>
+    <path d="M340 242c23-30 46-39 64-27-14 27-39 40-64 27Z" fill="#708d74"/>
+    <path d="M346 142v102" stroke="#4b5d43" stroke-width="3"/>
+    <path d="M328 246h43l-7 62h-29z" fill="#d7c4a5"/>
+    <path d="M321 246h57" stroke="#bda888" stroke-width="3"/>
+  </g>
+  <g>
+    <path d="M104 360c0-9 7-16 16-16h82c9 0 16 7 16 16v91H104z" fill="#c9b18c"/>
+    <path d="M104 451v67M218 451v67" stroke="#9a7751" stroke-width="8" stroke-linecap="round"/>
+    <path d="M95 373h132" stroke="#b89a70" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M592 360c0-9 7-16 16-16h82c9 0 16 7 16 16v91H592z" fill="#c9b18c"/>
+    <path d="M592 451v67M706 451v67" stroke="#9a7751" stroke-width="8" stroke-linecap="round"/>
+    <path d="M583 373h132" stroke="#b89a70" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M516 188v-52" stroke="#5f5d4e" stroke-width="3"/>
+    <path d="M487 188h58l-9 44h-40z" fill="#d4dccd"/>
+    <path d="M492 188c8 7 17 10 25 10s17-3 24-10" fill="none" stroke="#b7c4b1" stroke-width="2"/>
+    <path d="M498 156c-10-14-7-27 3-34 9 8 11 21-3 34Z" fill="#566f54"/>
+    <path d="M519 156c11-14 9-28-1-35-9 8-12 21 1 35Z" fill="#637d60"/>
+  </g>
+  <rect width="800" height="600" fill="none" stroke="#d8c9b3" stroke-width="2"/>
+</svg>

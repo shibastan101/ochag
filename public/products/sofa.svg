@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Зелёный диван в светлой гостиной">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#f0e7d6"/>
+      <stop offset="1" stop-color="#e7dbc6"/>
+    </linearGradient>
+    <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#587c67"/>
+      <stop offset="1" stop-color="#426552"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d2b995"/>
+      <stop offset="1" stop-color="#c5aa84"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <path d="M520 0h280v410H520z" fill="#e9ddc8" opacity=".55"/>
+  <path d="M573 98c0-44 36-80 80-80s80 36 80 80v252H573z" fill="#f4ecdc"/>
+  <path d="M573 98c0-44 36-80 80-80s80 36 80 80" fill="none" stroke="#d8c8ae" stroke-width="3"/>
+  <circle cx="655" cy="178" r="36" fill="#e8c98d" opacity=".7"/>
+  <rect y="442" width="800" height="158" fill="url(#floor)"/>
+  <path d="M0 486h800M0 540h800M0 584h800" stroke="#b39874" stroke-width="2" opacity=".4"/>
+  <ellipse cx="390" cy="511" rx="283" ry="32" fill="#8d7053" opacity=".18"/>
+  <g>
+    <rect x="156" y="382" width="460" height="94" rx="30" fill="#385846"/>
+    <rect x="183" y="264" width="416" height="168" rx="38" fill="url(#sofa)"/>
+    <path d="M211 343c38-27 82-40 131-40h163c48 0 88 12 112 34" fill="none" stroke="#6b8c76" stroke-width="3" opacity=".55"/>
+    <rect x="138" y="334" width="102" height="144" rx="34" fill="#4b705c"/>
+    <rect x="549" y="334" width="102" height="144" rx="34" fill="#4b705c"/>
+    <path d="M138 406h102M549 406h102" stroke="#365644" stroke-width="2" opacity=".5"/>
+    <rect x="194" y="346" width="176" height="104" rx="22" fill="#6f907b" opacity=".42"/>
+    <rect x="388" y="346" width="166" height="104" rx="22" fill="#6f907b" opacity=".42"/>
+    <rect x="225" y="302" width="137" height="116" rx="18" fill="#d2b690" transform="rotate(-4 293 360)"/>
+    <rect x="243" y="320" width="101" height="79" rx="12" fill="#c39f73" opacity=".5" transform="rotate(-4 293 360)"/>
+    <rect x="398" y="299" width="127" height="111" rx="17" fill="#b9634d" transform="rotate(3 461 354)"/>
+    <path d="M420 326c27 11 55 15 84 10M420 350c27 11 55 15 84 10" stroke="#d18d77" stroke-width="3" fill="none" opacity=".7"/>
+    <path d="M308 444v50M470 444v50" stroke="#7d5a39" stroke-width="11" stroke-linecap="round"/>
+    <path d="M291 502h34M453 502h34" stroke="#6a4b2e" stroke-width="9" stroke-linecap="round"/>
+    <path d="M539 390c54 2 78 23 78 52s-18 45-46 45" fill="none" stroke="#c7a671" stroke-width="14" stroke-linecap="round" opacity=".9"/>
+  </g>
+  <g>
+    <path d="M100 486c-3-58 19-96 30-124" fill="none" stroke="#3f5f49" stroke-width="5" stroke-linecap="round"/>
+    <path d="M93 484h37l-4 60H98z" fill="#b47750"/>
+    <path d="M112 380c-38-24-43-62-24-85 29 9 43 43 24 85Z" fill="#52745c"/>
+    <path d="M121 402c40-24 50-63 31-88-31 12-45 48-31 88Z" fill="#46664f"/>
+    <path d="M104 423c-32-13-46-39-37-61 25 3 43 28 37 61Z" fill="#5d8168"/>
+  </g>
+  <g opacity=".7">
+    <rect x="674" y="392" width="7" height="75" rx="3" fill="#987d5f"/>
+    <path d="M664 371h27l-5 27h-17z" fill="#c28b5c"/>
+  </g>
+  <rect width="800" height="600" fill="none" stroke="#d9cbb6" stroke-width="2"/>
+</svg>

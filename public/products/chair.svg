@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Зелёное кресло с мягким пледом">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#eee5d4"/>
+      <stop offset="1" stop-color="#e3d7c2"/>
+    </linearGradient>
+    <linearGradient id="chair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#608168"/>
+      <stop offset="1" stop-color="#466451"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d2b893"/>
+      <stop offset="1" stop-color="#c5a982"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <path d="M78 142c0-58 47-105 105-105h120c58 0 105 47 105 105v246H78z" fill="#f7f0e2" opacity=".7"/>
+  <path d="M78 142c0-58 47-105 105-105h120c58 0 105 47 105 105" fill="none" stroke="#d5c4a9" stroke-width="3" opacity=".8"/>
+  <rect y="430" width="800" height="170" fill="url(#floor)"/>
+  <path d="M0 478h800M0 532h800M0 580h800" stroke="#b1946c" stroke-width="2" opacity=".35"/>
+  <ellipse cx="385" cy="510" rx="280" ry="30" fill="#876846" opacity=".17"/>
+  <g>
+    <path d="M225 272c0-54 34-92 83-92h70c21 0 36 13 39 33l11 104c4 40 9 68 20 92H208c14-34 17-77 17-137Z" fill="#3b5947"/>
+    <path d="M250 293c0-46 27-80 68-80h72c40 0 68 34 68 80v83H250z" fill="url(#chair)"/>
+    <path d="M228 286c-28 0-48 18-48 43v79c0 26 17 43 42 43h25v-95z" fill="#54745e"/>
+    <path d="M551 286c28 0 48 18 48 43v79c0 26-17 43-42 43h-25v-95z" fill="#54745e"/>
+    <path d="M250 365h246v91c0 19-14 33-33 33H283c-19 0-33-14-33-33z" fill="#4e705a"/>
+    <path d="M256 363h234v30H256z" fill="#41614d" opacity=".55"/>
+    <path d="M287 319h171c9 0 16 7 16 16v50H271v-50c0-9 7-16 16-16Z" fill="#c2a37b" transform="rotate(-2 372 352)"/>
+    <path d="M300 334h142M300 355h120" stroke="#ab8a62" stroke-width="3" opacity=".55"/>
+    <path d="M327 486v26M445 486v26" stroke="#765331" stroke-width="10" stroke-linecap="round"/>
+    <path d="M311 514h38M430 514h38" stroke="#624427" stroke-width="8" stroke-linecap="round"/>
+    <path d="M512 310c41 5 63 24 63 49s-15 38-38 38" fill="none" stroke="#c8a26d" stroke-width="15" stroke-linecap="round"/>
+    <path d="M523 349c18 10 34 11 49 1" fill="none" stroke="#b48d5a" stroke-width="3" opacity=".6"/>
+  </g>
+  <g>
+    <rect x="589" y="352" width="135" height="13" rx="6" fill="#ac8053"/>
+    <path d="M606 365h10v117h-10zM707 365h10v117h-10z" fill="#93683e"/>
+    <path d="M631 333c0-8 6-14 14-14h42c8 0 14 6 14 14v19h-70z" fill="#d9c6a8"/>
+    <path d="M661 319c-14 4-22 1-29-8 9-5 20-2 29 8Z" fill="#5f795f"/>
+    <rect x="638" y="301" width="35" height="18" rx="4" fill="#e4d5bd"/>
+    <path d="M640 301v-13h31v13" fill="none" stroke="#b9a78c" stroke-width="3"/>
+  </g>
+  <g>
+    <path d="M100 445c-4-49 9-87 24-115" fill="none" stroke="#46634c" stroke-width="5" stroke-linecap="round"/>
+    <path d="M89 503h42l-6 45H95z" fill="#bc8157"/>
+    <path d="M120 387c-35-16-45-49-31-72 25 5 42 33 31 72Z" fill="#5c7961"/>
+    <path d="M128 411c33-25 38-59 19-79-25 14-34 48-19 79Z" fill="#4a674f"/>
+    <path d="M109 429c-30-5-48-26-44-49 26-2 46 18 44 49Z" fill="#6f8b72"/>
+  </g>
+  <rect width="800" height="600" fill="none" stroke="#d8c8b2" stroke-width="2"/>
+</svg>
